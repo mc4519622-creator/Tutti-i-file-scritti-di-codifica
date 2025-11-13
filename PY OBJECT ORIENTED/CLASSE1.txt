@@ -1,0 +1,21 @@
+I predicati semantici hanno un valore che varia da falso
+a vera con un certo grado di precisione e variabilità
+Agli estremi della membership function vale esattamente
+la logica classica. Su tutti i lvelli intermedi ho un valore
+di grado di appartenenza diverso da zero.
+logica multivalore
+class Dog:
+	def __init__(self, name, age):
+		self.name = name
+		self.age = age
+
+def speak(self, sound):
+	return f"{self.name} says {sound}"
+
+# Creating objects
+dog1 = Dog("Buddy", 5)
+dog2 = Dog("Lucy", 3)
+
+# Accessing attributes and methods
+print(dog1.name) # Output: Buddy
+print(dog1.speak("Woof")) # Output: Buddy says Woof

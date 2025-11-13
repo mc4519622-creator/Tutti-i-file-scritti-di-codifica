@@ -1,0 +1,62 @@
+import pandas as pd
+import numpy as  np
+import random as rnd
+import math as mth
+
+df = pd.read_csv('Tabella Carte.csv')
+
+accPoint_G1 = 0
+accPoint_G2 = 0
+
+if df['Carte_G1'] > df['Carte_G2']:
+	accPoint_G1 = accPoint_G1 + 1
+if df['Carte_G1'] < df['Carte_G2']:
+	accPoint_G2 = accPoint_G2 + 1
+	
+if df['ORI_G1'] > df['ORI_G2']:
+	accPoint_G1 = accPoint_G1 + 1
+if df['OEI_G1'] < df['ORI_G2']:
+	accPoint_G2 = accPoint_G2 + 1
+	
+if  df['Primiera_G1'] == 1:
+    accPoint_G1 = accPoint_G1 + 1
+if df['Primiera_G1'] == 0:
+	accPoint_G2 = accPoint_G2 + 1
+
+if df['SetteBello_G1'] == 1:
+	accPoint_G1 = accPoint_G1 + 1
+else:
+	accPoint_G2 = accPoint_G2 + 1
+
+if df['ReBello_G1'] == 1:
+	accPoint_G1 = accPoint_G1 + 1
+else:
+	accPoint_G2 = accPoint_G2 + 1
+	
+	
+Random( # 10-30, 40 - (10-30) ori 3-7 10- (rand 3-7)
+
+
+
+def randomization(numCarteLow = 10, numCarteHigh= 30 , numOriLow = 3, numOriUp = 7,
+					Primiera_G1 = rnd.randint(0,1) , SetteBello_G1 = rnd.randint(0,1), ReBello_G1 =rnd.randint(0,1):
+					
+					
+numCarte_G1 = rnd.randint(numCarte_low, numCarte_up
+numOri_G1 = rnd.randint(numOri_low, numOri_up)
+primiera_G1 = rnd.randint(0,1)
+settebello_G1 = rnd.randint(0,1)
+rebello_G1 = rnd.randint(0,1)
+numCarte_G2 = 40 - numCarte_G1
+numOri_G2 = 10 - numOri_G1
+primiera_G2 = 1 - primiera_G1
+settebello_G2 = 1- settebello_G1
+rebello_G2 = 1 - ReBello_G1
+	
+Scrivi(TOT_G1,TOT_G2)
+
+Scrivi in modalità append le seguenti righe
+	dataRow
+	scrivi su file dest, riga dataRow
+	nel path target, del file dest (nome file)
+Chiudi il flusso di stampa

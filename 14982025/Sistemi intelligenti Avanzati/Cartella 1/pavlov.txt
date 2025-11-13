@@ -1,0 +1,74 @@
+Progettazione di sistemi di controllo
+FOCUS:
+	Strategie di controllo e comportamento
+	:Planning,control,search,choice,prediction,classification,
+		generative AI
+	Robot process automation
+	
+	Agente interagisce con l'ambiente
+	che gli fornisce stimoli, mappando
+	ad uno stimolo una reazione.
+	
+	Esempio Pavlov : quando il cane vede la ciotola
+	iniziaa salivare.
+	
+	Parte un timer in prossimità del cibo.
+	Il timer diventa un interfaccia attraverso cui
+	lo stimolo viene regolato a essere prossimo al meccanismo del timer
+	
+	WHEN AGENTE RICEVE LO STIMOLO,
+		 EGLI AVENDO CAPITO LA PROSSIMITà TRA
+		 IL RINFORZO E IL TIMER, ALLORA RICONOSCE
+		 IL TIMER E PRODUCE LA MEDESIMA REAZIONE
+		 COMPORTAMENTALE, SOLO CHE ADESSO è CONDIZIONATA
+		 E QUINDI POTENZIALMENTE MODELLABILE
+		 
+		 IMPORTANZA INVIO STIMOLO ANTICIPATORE
+		 LO STIMOLO è INCONDIZIONATO
+		 
+	def type_stimolus:
+	[reward, regret, absence] # ho impostato l'interfaccia dello stimolo codificato
+	def stimolus(qta,key,type): # uno stimolo è di una certa quantità e diretto ad un dato agente
+								# e di un certo tipo (reward,regret, absence
+	    return key, subject[key], qta, type
+		
+	def POSIZIONE:
+		LOOKUP_TABLE (key, time , vedi interfaccia con dati geolocalizzati ( formato )
+	
+	def communication_pos(position):
+		return position
+		
+	def position(key,t):
+		return POSIZIONE[key,t]
+
+	def communication(key_1, key_2, msg, key_mem, memory,subject):
+	    return key_1, subject[key_1], memory[key_mem], msg
+		
+		
+	def enviroment(agents):
+		for x in agents:
+			for j in agents:
+				j = j + 1
+				communication(x, j,	position(x), (x,t), POSIZIONE, subject )
+				communication(j, x,position(j), (j,t), POSIZIONE,subject)
+
+	def lookupTable(time, agent, state,action, state_, reward):
+		READ and Prepare CSV
+		
+	def next(state, action, state_):
+		if(finale(state_) return state_end
+		return state_
+		
+	def transictionState(state,action, state_):
+		return next(state,action,state_)
+
+	def connect(a,b,c):
+		return (a,b,c)
+
+	def getReward(state,action,state_, time):
+	    read(lookupTable) # ottenere il reward secondo lo stato in cui si trova l'agente
+			
+	def reward(key_1, key_2, reward, key_mem, time)s
+		return communication(key_1,key_2, reward, key_mem, memory,subject)
+	def connectionReward(time,reward,qta):
+		connect(time, reward, qta)

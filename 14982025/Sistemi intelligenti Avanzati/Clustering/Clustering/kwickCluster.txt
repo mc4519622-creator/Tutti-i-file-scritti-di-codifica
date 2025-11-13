@@ -1,0 +1,13 @@
+importa libreria Matematica
+
+Correlation Clustering
+f : D -> {-1, 1 }
+
+def kwikCluster(v,index):
+    if(mth.abs(v, index) == 0): return None
+	if(mth.abs(v, index) == 1): return (v,index--)
+	pigreco[index], u,a,index = v[index]
+	C[index].append( pigreco[index])
+	C[index].append( sigma(pigreco[index],u) == 1 )
+	return cluster C[index]
+	kwikCluster(v[index].remove(c[index], r + 1))

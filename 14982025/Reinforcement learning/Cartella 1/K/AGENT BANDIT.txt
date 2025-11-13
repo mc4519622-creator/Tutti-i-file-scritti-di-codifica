@@ -1,0 +1,23 @@
+IMPORT LIBRARIES:
+
+X <- Random() #numero istante postazioni
+listaVittoriaPerdita <- Sampling({0,1}) x volte
+Scegli un indice, assegna a tale indice
+il numero simulato tra 0 e x sopra o sotto ad una certa
+soglia probabilistica
+
+La classificazione viene fatta anche attraverso funzione logistica
+
+funzione discretizza : Boolean -> {0,1}
+computa il vettore incrociando l'ammontare delle operazioni
+scelte, con il fatto che siano o meno state fatte sulla stessa
+postazione
+
+Vengono inserite funzioni di utilità come
+- Calcola il numero di giocatori in parallelo
+- Gestisci la turnazione
+- Lock/unlock : risorsa in uso esclusivo / risorse
+- calcolo reward
+- calcolo media punteggio
+
+MSF

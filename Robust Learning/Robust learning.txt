@@ -1,0 +1,61 @@
+oooo999999oooo99999999999999999999999999999999999999999999999999999999999def alpha_trimmed_mean a_i(m,n, I(= 1/( n - 2m)*I(m+1 <= i <= n - m)
+def alpha_Winsorized_mean = a_i = 1.0/n(m*I(i=n-m+1) + (I(m+1,<= i <= n-m)))
+def meanAbsolute deviation_MD(x) =1.0 / n sum( [ x[i] - x_mu for i in range(0,n])) ]
+def medianAbsoluteDeviation_MAD(x) = med(x - Med)X)|
+
+
+MAXIMUM LIKELIHOOD ESTIMATOR
+MLE = ARGMAX(mu) List.Prod (  f ( x_i - mu))
+	= ARGMAX(mu) List.Sum( log ( f ( x_i - mu ) ) )
+	= ARGMIN(mu) List.Sum ( - 1.0 * log ( f ( x_i - mu) ) )
+	
+let p(x) an even function	
+M-ESTIMATOR OF LOCATION mu_ = 
+	ARGMIN(mu_m) = List.Sum( p *(x_i - mu) )
+
+if p is differentiable with fi = p' then mu_m
+List.Sum fi(x_i - mu_m) = 0
+
+Family of huber functions
+for k >= 0
+	p_k(x) --> x^2 / 2 if |x| <= k
+	p_k(x) --> k[x] - k^2/2 if |x| > k
+	
+	fi_k(x) --> x        if |x| <= k
+    f1_k(x) -->sign(x)*k if |x| > k 
+
+Family of Tukey's biweight functions
+p_k(x)-->> ( k ^ 2/6 *(1 - (x / k)^2)^3		if |x| <= k
+p_k_x -->    k^2 / 6						if |x|  > k
+
+
+W(x) = fi(x) / x if x |= 0
+W(x) = fi'(0)    if x  = 0
+___________________________
+List.Sum(f_i(x_i-mu_m) = 0
+List.Sum W( (x_i - mu_m) * (x_i - mu_m) = 0 
+mu_m= List.sum (w_I * x_i) / List.Sum(w_i) w_I = W(X_i - mu_m)
+
+
+Scale equivalent
+ mu_m = argmin mu List.sum ( p * ( x_i - mu ) / sigma)
+ 
+ 
+ Robustness in multivariate analysis
+ f(x) = 1 / Sqrt (CovMatrix) * h(d^2(x,mu,CovMatrix)
+ d(x,mu,CovMatrix) = Sqrt( ( x - mu ) * (CovMatrix^-1 * (x - mu)
+ 
+
+
+Elipsoid variance : [ x : d^2 ( x, mu, CovMatrix ) <= x_p,alpha^2 } with  alpha the quantile of x^2 distribution with p degrees of freedom
+
+MultiVariance M ESTIMATOR
+
+List.Sum W_I ( d_i ^ 2) * (x_i * mu_m) = 0
+1.0/N List.Sum( W_2(d_i^2) (x_i-mu_m)(x_i - mu_m) ' = Sigma_M
+
+
+1. d_i ^(t + 1) = d(x_i,Mu_m(t),CovMatrix_m(t) t = 1,...,n
+2. mu_m^(t + 1) = List.Sum W_1(d_i^2*(t + 1) )* x_i / List.Sum W1*(d_i^2^(t+1))
+3. CovMatrix_M^(t+1) = 1.0/ N List.Sum (W_2(d_i^2* (t + 1)) * (x_i - mu_m^(i + 1) ( x_i - mu_M^(i + 1))'
+

@@ -1,0 +1,85 @@
+ public class Direzione{
+	bool state;
+	public Direzione(bool state):
+		this.state = state;
+	public setClass(int state){
+		this.state = state;
+	}
+	
+}
+
+public class Vehicle{
+
+	String targa;
+	Double velocita;	
+	Strada strada;
+	Position position;
+	public Vehicle(String targa, Double velocita, Strada strada, Position position){
+		this.targa = targa;
+		this.velocita = velocita;
+		this.strada = strada;
+		this.position = position;
+	]
+	public setStrada(Strada strada){
+		this.strada = strada;
+	}
+}
+
+public class ListaVehicle{
+
+	List<Vehicle> vehicles;
+	
+	public ListaVehicle(ArrayList<Vehicle> vehicles){
+	    this.vehicles = vehicles
+	}
+	
+	public class Position{
+	
+		int x;
+		int y;
+		bool percorrenza;
+		
+		public Position(int x, int y , percorrenza){
+			this.x;
+			this.y;
+			this.percorrenza = percorrenza // 1 -->  ; 0 <---
+		}
+public positionVehicles{
+	ListaVehicle listaV;
+	List<Integer,Integer> position;
+	
+	public positionVehicles(ArrayList<Vehicle> listaV, ArrayList<Integer,Integer,bool> position){
+		this.listaV = listaV;
+		this.position = position;
+	}
+
+}	
+	
+}
+
+public class Strada{
+    int x; // x > y
+	int y;
+	double lunghezza;
+	Direzione dir;
+	List<Vehicle> veicoli;
+	public Strada(int x, int y, Direzione dir, double lunghezza){
+		if(dir){
+			this.x = x;
+			this.y = y;
+		}else{
+		    this.x = y;
+			this.y = x;
+		this.lunghezza = lunghezza;
+	
+	}
+
+
+}
+
+public class City{
+	List<Strada, Direzione> listsStrada;
+	//esempio Object Strada Intero di percorrenza (1,-1) a-> b b >- a
+
+
+}

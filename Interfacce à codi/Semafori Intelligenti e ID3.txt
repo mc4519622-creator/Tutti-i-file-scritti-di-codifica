@@ -1,0 +1,14 @@
+Il principale obiettivo di un semaforo è di
+fornire un corretto e fluente supporto
+alla mobilità dei veicoli, in particolare
+nelle zone urbane. E' possibile utilizzare
+la funzionsse degli alberi di classificazione
+al fine di decidere quando un semaforo dovrebbe provare
+a fissare la luce verde rispetto ai requisiti
+stradali.
+
+Introduzione: decision making structure
+autonomous semaphore : fuzzy logic, neural network
+						decision tree
+						
+						

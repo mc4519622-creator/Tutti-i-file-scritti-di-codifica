@@ -1,0 +1,51 @@
+##n.b. nessuno si è mai spinto piu' oltre
+
+import numpy as np
+
+#DEF distancePoint (x,y) --> distanza 
+#def distanceEuclidean(x,y) --> calcola la distanza tra due vettori 
+#def operation Split : cicla su tutti i punti del datset, per ogni punto assegna una
+#distanza minima tra punti e centroidi. Crea una forma di contenimento e un range di
+#lunghezza massima per fare finire la distanza entro un certo cluster. I Cluster vengono
+#splittati almeno in due parti, con assegnati i punti ai centroidi. Il clustering è
+#esclusivo e prevede che la alberatura venga splittata fino ad ottenere punti appartenenti
+#ai cluster
+
+#divide et impera : From merge to split, from split to merge ( top-down, bottom up ) 
+
+
+def data_hierarchic(data, connection, mean):
+Il clustering gerarchico prevede la scissione iterativa del main cluster in altri
+che abbiano una certa misura di dissimilarità simile. Quindi si creano sotto-clusters
+omogenei fin quando non vi è convergenza.
+
+#def assign(x,centroid) # assegna elemento a cluster
+#def inizializza(xs, clusters,) # assegna all'elemento x[idx] il cluster randomico
+# tale scelta non ha peso, in quanto l'algoritmo di clustering gerarchico non dipende
+dalla inizializzazione, questo perchè la computazione è one-way, ad unica via, che converge sempre
+
+
+def distancePoint(x,y):
+	return (mth.sqrt(x**2 + y**2 )**2)
+def distanceEuclidean(x,y):
+	distance = 0
+    for idx in range(len(x)):
+	    distance.append( distancePoint  (x[idx],y[idx]) )
+	return sum(distance)
+	
+def assign(x, cluster):
+	cluster.append(x)
+	meanCluster = np.mean(cluster)
+	return cluster, meanCluster
+	
+def elimina(x, cluster):
+	cluster.delete(x)
+	meanCluster = np.mean(cluster)
+	return cluster, meanCluster
+	
+def inizializza(xs, centroids):
+    clusters = []
+	for idx in range(len(xs)):
+		clusters.append(assign(xs[idx], rnd.randint(len(range(centroids)))))
+	return clusters
+	

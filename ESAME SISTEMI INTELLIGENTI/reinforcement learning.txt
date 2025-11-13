@@ -1,0 +1,84 @@
+actions = list of actions
+states = list of states
+# definisco tutte le possibili azioni connesse ad ogni specifico
+#stato
+def A(state):
+	accumulator = []
+    for state in states:
+		for a in A:
+			accumulator.insert(state,a)
+	return accumulator
+# uno stato s cambia in base alla azione a seconda una
+# regola che viene valutata da una macchina a stati finiti probabilistica
+
+def changeState(a,s, mappa):
+	return mappa([s,a])
+
+
+def msf(action, state, mappa):
+	return msf(action, changeState(action,state, mappa))
+	    
+def bayesFormula(A,B):
+	return P(B!A)* P(A) / P(B)
+	
+def probability(s_first, (s, a)):
+    return bayesFormula(s_first,(s,a))
+
+
+Action based on current State
+The current state changes
+
+Finite decision processes
+S set of States on A actions
+
+For each s € S A(s) set
+actions possibles.
+
+State transition to be stocastic
+
+D asintotic (s,a)
+	for each s€ S and a€ A
+	there exist probability
+	p( s' | s,a) s':next state
+	
+MDP:
+{S,A, {p(.| s ,a) : a € a, s € S}
+
+def MDP:
+    S = [set of states]
+	S0 = Initial State
+	A = [set of action]
+	def P(a,s):
+		Probability(a,s)
+	policy = [s0, a0, a1,..,a_n]
+	Trajectory = p(s_first |(s(t), a(t))
+
+def policy(A,t):
+	return nextState(a, t)
+def nextState(a,t):
+	return s(t)
+Control policy
+- Initial state --> Set of actions
+Trajectory : s(t+1) asymptotic p(.|s(t), a(t)
+P(s(t+1) = s | st,at) = p(s| s(t),a(t)
+WHERE P conditional probability.
+
+policy p_greco : S -> A 
+a(t) € p_greco (S) = A(s(t))
+Randomized policy:
+P( s(t) = s'| s0,..,s(t-1))
+= P(s(t) = s' | s(t-1)
+    for each s' € S
+	for each t >= 1
+= sum(p(s'|s,a)p_greco(a|s)
+	on a € A(s)
+REWARD
+
+sia (s0,a0,a1,..,) la traiettoria
+di stati e azioni possiamo attribuire
+alla policy un valore atteso per ogni traiettoria
+
+REWARD : r(t) = S x A --> |R
+terminal reward function
+
+

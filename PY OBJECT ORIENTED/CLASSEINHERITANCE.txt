@@ -1,0 +1,13 @@
+class Animal:
+	def eat(self):
+		print("I can eat!")
+
+class Dog(Animal):
+	def bark(self):
+		print("I can bark! Woof woof!!")
+
+# Creating an object of the Dog class
+dog = Dog()
+dog.eat() # Output: I can eat!
+dog.bark() # Output: I can bark! Woof woof!!
+

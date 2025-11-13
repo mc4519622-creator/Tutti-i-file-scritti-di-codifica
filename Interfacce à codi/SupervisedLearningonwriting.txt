@@ -1,0 +1,25 @@
+l'agente non deve esplorare per trovare l'azione.
+Viene fornita l'uscita desiderata.
+Cosa apprende?
+-Si può solo dare un numero limitato di esempi
+
+Esplorare tutte le possibili scelte è impossibile combinatorialmente
+
+L'agente è aiutato da un teacher che lo inizializza,
+deve poter generalizzare.
+
+Algoritmo k-nn, si definisci funzione distanza sui dati
+ingresso.
+Per ogni input, vogliamo decidere tra due azioni, la migliore
+abbiamo esplorato altre situazioni. Se scelto
+la situazione piu' vicina, sceglierei una azione .
+Se allargo il campo i visione del' agente ad una
+misura maggiore.
+soluzione intermedie, media pesata con la distanza
+posso scegliere max
+media pesata del massimo.
+
+Diversi gradi : k , misura di distanza,come elaborare
+i dati che abbiamo considerato
+
+Modelli : tabelle di look up

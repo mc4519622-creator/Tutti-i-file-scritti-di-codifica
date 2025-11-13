@@ -1,0 +1,40 @@
+Progetto keyword
+Caricamento
+dataset
+file csv
+lettura nome colonne
+lettura tipo colonne
+lettura righe
+leggi dati
+
+|>elimina NAN,Null
+|>calcolo statistiche
+|> 1)Media
+|> 2)Moda
+|> 3)varianza
+|> 4)deviazione standard
+|> Grafici
+|>istogramma per valore continui
+|>barplot per valori discreti
+|>boxplot
+|>pie plot
+|>scatter plot ( verifica qualitativa correlazione  )
+|>verifica ipotesi comportamento ( forte | debole ) lineare
+|>clustering
+|>inertia
+|>best number of clusters
+  (Miglior numero di cluster)
+|Z processo iterativo
+!> Clustering gerarchico e divisivo e agglomerativo, robusto
+|>k-means
+|>multi level models --> gerarchico
+|>agglomerativo (bottomp up)
+!>divisivo (top-down)
+!>Anova : confronto statistiche gruppi
+!>Regressione
+|>	- lineare
+|>	- multilineare
+|>	- Non lineare
+|>	- polinomiale
+
+

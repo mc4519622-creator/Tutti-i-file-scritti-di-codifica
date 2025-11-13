@@ -1,0 +1,51 @@
+Introdution to Modern Distributed  systems
+	Basic Conceptm requirements and trends of evolution
+	Fundamentals of virtualization
+Cloud computing fondamentals
+	Service
+	Model
+	Technology
+	Case studies
+	Migration
+MicroService Architecture Fundamentals
+		Basic concepts
+		MicroService Migration
+		Container-based technologies, developmenr, orchestratition, and deployment
+		
+Non functional aspect of modern distributed systems
+Assurance, Audit, risk techniques
+audit, certification, compliance
+risk techniques
+Resilience and fault toleran
+
+[Google]
+A distributed system is a collection of indipendent
+computers(nodes), that communicated over a network
+and coordinate their activity to function as a single
+coherente system to the user.
+
+Cloud systems provide services that cannot be offered by a single user
+such as : crypto-currency systems, scientific simulation,
+blockchain technologiesm, AI Platforms
+
+[Google]
+The cloud virtualization referes to the process of rapresenting
+information about cloud infrastrucutres and resource relations trought diagrams or chart.
+
+This approach simplifies the understanding of cloud enviroments for organizations,
+making it easier to manage and optimize their cloud resources.
+
+
+Distributed System Paradigm:
+- The basic Trivia
+- Definitions
+- Properties
+- Architectures
+- Process
+- Communication
+- Cosistency and replication
+
+The Agent Are:
+
+Like in IMG
+

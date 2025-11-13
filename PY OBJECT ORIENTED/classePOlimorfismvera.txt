@@ -1,0 +1,28 @@
+class Bird:
+def intro(self):
+print("There are many types of birds.")
+
+def flight(self):
+print("Most of the birds can fly but some cannot.")
+
+class Sparrow(Bird):
+def flight(self):
+print("Sparrows can fly.")
+
+class Ostrich(Bird):
+def flight(self):
+print("Ostriches cannot fly.")
+
+# Creating objects
+bird = Bird()
+sparrow = Sparrow()
+ostrich = Ostrich()
+
+bird.intro()
+bird.flight() # Output: Most of the birds can fly but some cannot
+
+sparrow.intro()
+sparrow.flight() # Output: Sparrows can fly
+
+ostrich.intro()
+ostrich.flight() # Output: Ostriches cannot fly

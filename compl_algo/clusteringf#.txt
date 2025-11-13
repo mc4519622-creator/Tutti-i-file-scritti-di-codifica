@@ -1,0 +1,27 @@
+public interface Clustering{
+	public Boolean minVal(Integer x, Integer y);
+	public Boolean lessThan(Integer x, Integer y)
+	public List<Integer> feature;
+	public List<Integer> centroids;
+	public pointsToCentroids(points,centroid);
+	public assignCentroid(Integer punto, Integer centroids);
+	public computaMedia(Integer baricentro;
+}
+
+let minVal x y = if x < y then x else y
+let lessThan x y = x < y
+let rec feature lista f=
+    match lista with
+	|[] -> f 0
+	|x::xs -> f x :: feature xs f
+let rec centroids lista  points f =
+    match lista with
+	|[] -> f []
+	|z::xs, y::ys ->
+	    match x with
+		|[] -> f []
+		|k::ks ->
+		    match y with
+		|[] -> f([])
+		|j :: js -> minVal j, k ::
+		centroids ks::xs js:: ys

@@ -1,0 +1,39 @@
+{
+    "aTR": {
+        "Street": false,
+        "Avenue": {
+            "aNC": {
+                "None": false,
+                "A few": false,
+                "A lot": true,
+                "Some": {
+                    "aDT": {
+                        "Afternoon": false,
+                        "Midday": true,
+                        "Morning": {
+                            "atD": {
+                                "Holiday": true,
+                                "Week": {
+                                    "aGL": {
+                                        "Sufficient": false,
+                                        "Insufficient": {
+                                            "aRH": {
+                                                "False": true,
+                                                "True": false
+                                            }
+                                        },
+                                        "Excessive": false,
+                                        "Necessary": false
+                                    }
+                                },
+                                "Weekend": false
+                            }
+                        },
+                        "Night": false,
+                        "Early Morning": false
+                    }
+                }
+            }
+        }
+    }
+}

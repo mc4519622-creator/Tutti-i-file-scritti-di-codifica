@@ -1,0 +1,2 @@
+Variabili di slack : In un modello di ottimizzazione possono essere presenti vincoli nella forma x_i > 0 o x_i < 0, se si vuole ottenere il vincolo attraverso un uguaglianza e mantenendo tutte le variabili maggiori o uguali a zero, allora si inseriscono le variabili di slack.
+Ad esempio : x1 - 5x2 > 0 --> x1 + 5x2 - x3 > 0 x1,x2,x3 > 0

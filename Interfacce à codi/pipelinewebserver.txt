@@ -1,0 +1,71 @@
+# ho codificato un nuovo protocollo di comunicazione
+
+#def webservice(typeRequest,indexPort,VirtualAddress,bodyRequest)
+ # Component, interface
+	webservice().getFile().from_Request().parsed().mapping ( req --> document ).response()
+	.format().sendToEndPoint().attachFile().Response.Status()
+
+public class Resource{
+	this.nome;
+	this.address;
+	
+public Resource(String nome, String Address)[	}
+	public Resource(String nome, String Address){
+		this.nome = nome;
+		this.Address = Address;
+	}
+	public Resource getResource(){
+		return this;
+
+}
+	
+public Request{
+	private String typeReq;
+	private int status;
+	private Object file;
+	private String VirtualAddressSender;
+	private String VirtualAddressTarget;
+	public Request(int typeReq, int status,Object file, String VirtualAddressSender){
+		this.typeReq = typeReq;
+		this.status = status;
+		this.file = file;
+		this.VirtualAddressSender = VirtualAddressSender;
+		this.VirtualAddressTarget = virtualAddressTarget;	
+	{
+}	
+	
+public class webservice{
+	private Boolean isCalled;
+	private String VirtualAddress;
+	private Integer door;
+	private Request req;	
+	private List<Resources> resources
+	
+	public webservice(Boolean isCalled,String VirtualAddress; Integer door,
+					List<Resources> resources){
+					this.isCalled = isCalled;
+					this.VirtualAddress = VirtualAddress;
+					this.door = door
+					this.resources = new ArrayList<Resources>()
+	}
+}
+ìlet webservice 
+	webservice call		|>
+	via API Service		|>
+	Access to VirtualAddress |>
+	Access to door		|>
+	Type Request (PUT,POST,GET) |>
+	if TypeRequest.GET  |>
+	   Parse the address|>
+	if typeRequest.POST |>
+	webservice.getFile  |>
+	from_Request		|>
+	parseDocument		|>
+	mapDocument to Req	|>
+	Write file to return|>
+	Format file JSON/XML|>
+	Attach file to Response |>
+	SendToEndPoint		|>
+	getStatusResponse	|>
+	if Status.200 ==> OK
+	

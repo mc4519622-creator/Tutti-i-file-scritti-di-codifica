@@ -1,0 +1,208 @@
+Clustering
+l'Agente : cosa può fare nell'ambiente, cosa può sapere dall'ambiente,
+		   quali sono le conseguenze sull'ambiente del suo comportamento?
+		   cosa deve sapere per adattarsi all'ambiente in maniera ottima.
+		   
+		   
+
+Nel R.L. Pone domande all'ambiente e da esso riceve l'informazione qualitativa
+S/N, 0/1.Tale risposta influenza la tenuta del comportamento oggetto di domanda, ricevendo
+quindi una misura puntuale.
+
+L'agente può guardare l'ambiente e chiedersi se vi siano in esso, istanza che
+abbiano un alto grado di similarità. Ossia tale prerequisito permette
+di raggruppare elementi simili tra loro in una struttura dati omogenea internamente
+e interconnessa esternamente, mantenendo le relazioni strutturali
+
+Clustering : raggruppamento di oggetti, situazioni,elementi, funzioni
+in gruppi omogenei tra di loro e rispettivamente disomogenei nella loro relazione tra diversi.
+ 
+Prototipo : elemento più rappresentativo del clustering per riassumere il tipo di 
+raggruppamento. Può essere utilizzato nella clusterizzazione per omogenità
+
+Statisticamente vengono formulate ipotesi sui dati, le quali possono essere validate e non convalidate.
+
+Il clustering non è un processo esogeno e non richiede feedback dall'ambiente.
+
+Ridondanza : presenta di oggetti con gli stessi valori : clusters diversi hanno effetti diversi sulla ridondanza dei dati
+
+Dato uno spazio di dominio ad alta dimensionalità, si può creare un sottoinsieme di feature, detto spazio
+delle feature, il quale sia rappresentativo del fenomeno.
+
+Il problema della Total quality : vincolo di perfezione , senza difetti del prodotto in cosruzione.
+Type object critical. Il clustering tramite tecniche di conputer vision può rilevare i difetti, o tramite esperienza
+statistica e di misurazione delle feature, vedere l'aderenza allo standard di perfezione.
+ 
+Per spiegare la differenza tra feature ad effetto locale a quello di effetto globale prendiamo il seguente esempio:
+Feature locali : significatività, riconoscibilità, presenza di corners.
+Mentre la feature globale può essere l'illuminazione generata dal sole, la sua gradazione e l'assenza/presenza di questa.
+
+Per il clustering è opportuno definire una opportuna funzione di dissimilarità.
+Essa può essere una funzione distanza adeguato allo spazio ed al campo algebrico.. basata come dominio sullo
+spazio delle feature. A seconda della scelta di funzione distanza, cambieranno i risultati,
+persino sugli stessi pattern in ingresso
+
+Scelta delle feature:
+	1) Problema di feature Selection : effettuato attraverso il Boosting.
+	Statisticamente verifico la assenza di correlazione tra la feature ed il risultato ottenuto, in tal caso
+	rimuovo le feature che non hanno correlazione con l'outcome.
+	
+	2) Come valutare la similarità della feature
+	La distanza euclidea è appropiata nel caso in cui tutte le feature siano proporzionate le une con le altre.
+	Ossia queste devono essere scalate attraverso ad esempio la normalizzazione.La distanza è sinonimo di
+	dissimiralità. Tale memorizzazione si basa sul valore {Min e Max} := x - min(x) / max - min
+	
+	Alcune funzioni notevoli di dissimilarità
+		
+	Mahalanobis : dist(x,y) = (x_k - y_k * s^-1(x_k - y_k) S : matrice di covarianza
+	Euclidea    : dist(x,y) =  Math.Sqrt ( Sum ( x_k - y_k ) ^2)^1/2 caso particolare p = 2
+	Minkowsky   : dist(x,y) = (Sum(x_k-y_k)^p)^1/p caso generale con p 
+		per p --> + infinity dist(x,y) -> max(x,y)
+		
+		
+NB: Per effettuare il clustering l'agente non ha bisogno di interagire con l'ambiente, non ha bisogno
+di feedback, ma successivamente la conoscenza prodotta andrà ad interagire nell'ambiente. Si dovrà attivare
+n sistema di learning che agisca strutturalmente e verifichi le misure e le prestazioni dell'algoritmo di clustering
+
+Fasi del clustering:
+-Data Sample / Pattern |> Feature selection |> Feature |> Clustering algorithm selection or design
+|> produzione Clustering <|>Clustering Validation <|> Result interpretation ==> KNOWLEDGE
+
+Il ciclo di vita del processo di clustering può essere a doppia direzione. In tal senso vi è il continuous learning
+e conituazione di raffinamento.
+
+Domande da porsi:
+I Cluster ottenuti sono significativi?
+Il Clustering ha operato con successo?
+in che modo i dati si distribuiscono rispetto ad i cluster.
+Ricerca Cluster, validazione del cluster, speculazione di conoscenza consolidata in diversi passi iterativi, che siano
+robusti.
+
+Problemi
+il clustering non è di per sè un problema ben posto. Vi sono diversi gradi di libertà da fissare su come
+effettuare un cluster.
+1) Rappresentazione dei pattern
+2) Calcolo delle Feature
+3) Definizione misura di prossimità attraverso le feature
+4) Tipo di algoritmo di clustering(Gerarchico o partizionale)
+5) Validazione dell'output ==> Testing
+
+Quanti clusters?
+
+Soluzione teorica : AKaike, 1974, Vrieze 2012, 
+Soluzione empirica )fritzke 1996, Marsland 2002
+	
+I Tipi di clustering sono:
+- Gerarchico e partizionato 
+Gerarchico INPUT DATI --> Agglomerazione
+E' consigliato quando si dovrebbe generare una gerarchia
+Si usa la struttura dati ad albero.
+Ricorsivamente si costruisce l'albero
+Init :
+	K punti scelti
+		Per ogni K si cerca il più vicino punto J, assegnando K-> J
+	Dopo aver valutato i punti si confrontano i clusters : Per ogni cluster X Calcolo
+		Per ogni cluster L, si cerca il cluster più simile	a X. 
+		Si assegna al cluter X il cluster L
+	Criteri di convergenza: la struttura gerarchica è completa
+
+Il clustering gerarchico è robusto alla inizializzazione, questo vuol dire che le sue performance
+non sono connesse alle prestazioni.
+	
+Metodi: Split e Merge
+	
+Partizionamento : Si può usare come stima la massima omogeneità
+Hard Clustering : k-means, quad-tree-decomposition
+Soft Clustering : mappe di Kohen
+Algoritmi statistici
+
+Clustering agglomerativo:
+il continuo ricorso alla ricorsione rende computazionalmente molto elevato il costo della operazione di split
+Il clustering agglomeriativo è bottom-up, mentre il clustering gerarchico + top-down.
+
+Il problema diventa : quando è significativa la soluzione finale?
+
+Operazione Merging nel clustering:
+1) Viene definita la funzione di dissimilarità 
+	Prima sui punti, poi sui clusters.
+	
+1.1) Complete Linkage : Scelta di valore massimo nella distanza tra clusters
+1.2) single linkage   : Scelta del valor minimo di dissimilarità tra cluster interno
+1.3) Complete linkage : scelta del valore massimo della differenza tra due diversi Clusters
+						rappresentati dal loro centro(baricentro)(media)(mediana)(Centroidi e punti) --> Prototipo
+1.4) Calcolo del Total Square Mean Error, varianza pari a 0 all'interno del centroide per tutti i punti
+		Varianza in classe e tra classi (Anova)
+
+	cp
+ O	considerate O(n^2)
+ sensitivity to outliers ( inferenza robusta)
+ 
+Clustering partitivo :
+ Si vuole rappresentare i dati con i prototipi che 
+ appartengono al medesimo spazio di feature.
+ La pertizione tra feature genera lo spazio di Voronoi
+ 
+ Gli Algoritmi piu' intuitivi : quad-tree definition
+ quadro, cubo, ipercubo. Creo un albero di quad:
+ elementi quadrati. per divisioni successive.
+ Non tutti i quad devono essere per forza divisi.
+ L'obiettivo è quello di partire da un 
+ Inizializzazione,
+ Suddivisione dello spazio di feature nei dati
+ al fine di ottenere il massimo di similarità 
+	la similarità maggiore sono quelli che andrebbero suddivisi.
+	i quad con valor medio di colore
+ 
+ K-Means in cui lo schema ha un certo funzionamento
+ 1. A ciascun dato assegno un centroide,calcolando la
+ distanza tra i prototipi ed i dati.
+ I prototipi si spostano in modo tale da ottimizzare
+ la distanza.
+ 
+ Funzionamento Algoritmo:
+ - (Inizializzazione dei centroidi)
+ - (Assegnamento)Identificazione k partizioni, usando k-centroidi
+ - Euristiche o in modo casuale dove assegno i centroidi
+ - (Aggiornamento) Prendo dato in ingresso e lo assegna al cluster più vicino.
+ - Il centroide viene ricalcolato ad ogni ingresso nel suo cluster
+		- I Protipi si sono spostati significativamente?
+			Si/No ( convergenza ) e termine addestramento.
+		
+Formalizzazione
+Siano N i pattern di ingresso {x_j}
+Siano C_k prototipi che vogliamo diventino i centrodi
+dei cluster x_;		
+X_j e C_k € |R^n
+Proprietà : i cluster coprono lo spazio delle feature.
+			i cluster sono disgiunti
+			Funzione Obiettivo: sum(sum((|x_j.k - C_k)))^2
+Problemi : cattiva inizializzazione.
+Idea: il centroide potrebbe essere generato
+calcolando la media su tutti i punti?
+
+Soft-clustering 
+i centroidi vengono spostati e non posizionati.
+Spostamento iterativo
+Gli spostamenti vengono ridotti via via che l'apprendimento procede assumendo la loro posizione finale.
+
+Competitive Learning:
+1) Definisco ogni cluster con il suo prototipo
+2) Guardo un unico dato che induce un aggiornamento
+di tutti i prototipi, attraverso Reti ANN e modello del neurone.
+Nel soft clustering ci si chiede come spostare i prototipi.
+	Ci sono diversi attori:
+		Lo spostamento dipende dalla distanza
+		e funzione lamb.
+			E' una funzione di vicinato.
+				Tanto più il prototipo è vicino al dato, tanto più lo spostamento sarà piu' grande
+				E' tipicamente una funzione esponenziale decrescente, la cui velocità di decrescita, dipende da sigma
+				Un campo recettivo cha sia sensibile tra differenze di posizioni dati e prototipi
+				E' una funzione gaussiana.
+				Lambd. delimita i diversi tipi di algoritmo competitivo.
+				Come il k-means il dato viene associato ad una partizione dello spazio che viene create
+				in soft- mode alla partizione più
+				
+				Learning rate, decrescita
+				funzione vicinato nel tempo esponenziale decrescente
+				Neural gas
+1:13

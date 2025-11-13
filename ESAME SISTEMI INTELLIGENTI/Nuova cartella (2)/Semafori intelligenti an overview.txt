@@ -1,0 +1,71 @@
+Design from scratch
+Semaforo intelligente o semafori smart:
+- Definizione [1]
+
+Un semaforo intelligente è un sistema di controllo del traffico che utilizza
+sensori,telecamere e altre tecnologie per regolare
+il flusso veicolare in modo più efficiente e dinamico,
+rispetto ai semafori tradizionali.
+I Semafori intelligenti si adattano alle condizioni del traffico
+in tempo reale, ottimizzando i tempi di attesa e riducendo la 
+congestione.
+
+Esso utilizza dei timer attraverso cui regolare il cambio e
+mantenimento delle varie luci.
+
+Tale semaforo è connesso con il risparmio economico e il loro
+stesso funzionamento ottimizzato.
+Saranno dotati di sensori, luci migliori e più visibili, di
+connessione wireless.
+Attraverso i sensori otterranno dati e informazioni,
+incrociandole con il sapere di tutte le conoscenze stradali
+connesse come parametro al suo compito.
+Il principale vantaggio in termini di sicurezza risiede
+sul fatto che la gestione del traffico implica, se effettuata
+bene una sicurezza in più contro gli incidenti. Vi è una sorta
+di vincolo ambientale, basato sulle luci scelte, da parte del
+semaforo.
+I Semafori intelligenti quindi non si basano soltanto sul loro
+clock ma anche filtrato dalle informazione della rete in cui
+si trova.
+Vengono eliminate le attese inutili, diminuendo il consumo di
+carburante.
+Vi sono inoltre i rilevatori della attesa dei veicoli , sotto
+l'asfalto, attraverso sensori elettromagnetici, i quali segnalano
+la presenza o l'assenza di veicoli in coda.
+
+	- Sensori : installati sull'asfalto, palline semaforiche
+				tramite telecamere : rilevazione presenza del
+				flusso dei veicoli, pedoni e ciclisti 
+				e monopattini. Si potranno rilevare effrazioni
+				e la velocità dei veicoli
+				Questi sono i semafori con rilevazione ambientale
+				Vi sono inoltre i sensori ottici che sfruttano
+				una rete di telecamere o sensori infrarossi che rilevano
+				la presenza all'interno della zona critica dell'incrocio
+				
+	- Elaborazione dati : i dati raccolti vengono elaborati
+				per ottenere la stima della durata ottimale
+				(rosso,giallo,verde)
+	- Connettività : Semafori come nodi di una rete centrale
+					 attraverso cui ottenere i dati per la
+					 calibrazione di sè stessi
+	- Funzioni aggiuntive : monitorare qualità dell'area
+							rilevare moto della terra incluse
+							le informazioni per la sismica
+Benefici dei semafori intelligenti :
+	- Riduzione della congestione migliorando il flusso del
+	  traffico
+	- La riduzione dei tempi di attesa per diminuire l'inquinamento
+		Es. circolare esterna milano con semafori ad onda verde
+	- Riduzione potenziali degli incidenti, dato che viene
+		gestito il traffico
+	- Risparmio energetico : uso di led. Esso è stimato ridurrà
+	del 50% il costo della energia elettrica, oltre a ottenere
+	una migliore visibilità, oltre che attraverso una regolazione
+	della intensità a seconda del clima, dell'ora, della assenza di
+	auto in coda.
+	
+
+References
+[1] https://www.zerounoweb.it/iot/semafori-intelligenti-cosa-sono-come-funzionano-esempi-e-vantaggi/

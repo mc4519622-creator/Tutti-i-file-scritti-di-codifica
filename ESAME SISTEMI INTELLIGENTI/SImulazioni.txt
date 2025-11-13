@@ -1,0 +1,35 @@
+#file: leggi del moto
+def v(targa,time):
+	listaVeicoli = generaVeicoli()
+	valoriVeicoli = []
+	for t in time:
+		for Veicoli in listaVeicoli:
+			valoriVeicoli.append(x,t,random.nextInt(30,50))
+	return valoriVeicoli
+	
+def listaVeicoliInAttesa(time):
+	VeicoliInAttesa = []
+	for t in time:
+		numVeicoli_in_coda = random(0,10)
+		for nv in numVeicoli_in_coda:
+		    VeicoliInAttesa.append(random(0,100000, t)
+	return VeicoliInAttesa
+	
+def signal_to_auto(isFreeThePassage):
+    if isFreeThePassage:
+	    VeicoliInAttesa.delete(0)
+	
+def constructNetOfSemaphores:
+    number_semaphores = random(10,50)
+	accSemafori = []
+	for x range(10,in number_semaphores):
+		accSemafori.insert(x)
+	return accSemafori, number_semaphores
+	
+def connection_Graph(accSemafori):
+	v = random(10,number_semaphores)
+	w = random(10,number_semaphores)
+	if(w != x):
+		return (v,w)
+	else
+		return -1

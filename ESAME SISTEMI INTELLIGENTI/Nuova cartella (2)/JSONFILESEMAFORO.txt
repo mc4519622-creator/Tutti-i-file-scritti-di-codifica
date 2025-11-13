@@ -1,0 +1,21 @@
+
+
+
+tree_navigator = { aTR : input_aTR }
+
+
+tree = { 'aTR' : { 'Street' : False , 'Avenue' : {'aNC' : 
+        { 'None' : False , 'A few' : False  , 'A lot' : True ,
+          'Some' : { 'aDT' : { 'Afternoon' : False , 'Midday' : True , 
+                              'Morning' : { 'atD' : { 'Holiday' : True , 'Week' : {'aGL' : 
+                            {'Sufficient' : False , 'Insufficient' : {'aRH': {'False' : True, 'True' : False} },'Excessive' : False
+                            , 'Necessary' : False} }, 'Weekend' : False  } }, 
+                              'Night' : False, 'Early Morning' : False  } }  } } }}
+
+
+
+aNC = { 'None' : range(0,2) , 'A Few' : range(3,15) , 'Some' : range(16,30), 'A lot' : range(31,50)}
+aGL = { 'Insufficient' : range(0,25) , 'Sufficient' : range(26,30) , 'Necessary' : (31,35) , 'Excessive' : range(36,100) }
+aDT = {  'EM'  : 'Early Mourning' , 'M' : 'Mourning' , 'Md' : 'Midday' , 'A' : 'Afternoon' , 'N' : 'Night'}
+aTR = {  'A' :'Avenue' , 'S' : 'Street' }
+aTD = { 'W' : 'Week', 'Wd' : 'Weekend' , 'H' : 'Holiday'}

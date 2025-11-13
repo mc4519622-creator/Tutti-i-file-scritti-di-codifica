@@ -1,0 +1,169 @@
+Problema di decisione:
+X su {0,1} è una coppia
+(I,q):
+-I sottoinsieme {0,1}*
+	insieme delle stringhe
+	binarie delle istanze valide
+	del problema
+-q (decisore) I -> {0,1} è la funzione di decisione 
+ se q(I] = 0 o q(I) = 1 (ISTANZA POSITIVA O NEGATIVA)
+ 
+ PER OGNI i € I X(i,q) è corretto
+ se resituisce una istanza corretta della funzione q
+ 
+ Esempio Algoritmo su Grafo:
+ I = (G, k)
+ G = (V,E)
+ I( ( V , E), k) k € N
+ q ( I ) : 1 se G contiene un sottografo di almeno k elementi
+ q ( I ) : 0 altrimenti
+ 
+ 
+ I = (G,k) G 0(V,E), K € NEGATIVA
+ Q(I) = 1 CON I = (G,k sse
+ G contiene una clique/sottografo completo su almeno k vertici
+ 
+ Problema del clique:
+ In teoria dei grafi, una cricca (o clique) è un insieme V di vertici in un grafo non orientato G, 
+ tale che, per ogni coppia di vertici in V, esiste un arco che li collega. 
+ In modo equivalente, si potrebbe dire che il sottografo indotto da V è un grafo completo. 
+ La dimensione di una cricca è definita come il numero di vertici che contiene. 
+(Per ogni x,y € V esiste un arco che li collega.)
+
+VerificaCricca ( Vertici v ):
+    counter i = 0 ; i < Size(V)	-1
+	counter j = 1 ; i < Size(V)
+		if (v[i] , v[j] € Edge)
+			continue
+		else
+			(v[i] , v[j] <- (Edge new)
+
+Performances:
+|I| : lunghezza della codifica in bit,
+		su una istanza I € I
+		Es. lista di adiacenza su grafo
+
+se A risolve il problema X =(I,q), indichiamo
+con T(A)(n) = max( T(A)(I) : |I| <= n}
+   con istanze di calcolo di dimensione al più n.
+A risolve X = (I,q) in tempo polinomiale se
+	T(A)(n) = O( n ^ k) con k € |N
+	
+Oracolo:
+Un algoritmo ha accesso ad un oracolo per X = (I,q)
+quando può ottenere in tempo unitario il valore q(i),
+i€I 
+Riducibilità di Karp
+Un problema Y è polinomialmente riducibile ad un altro
+roblema X, denotato con Y <=P x quando:
+- Esiste un algoritmo che risolve Y in tempo polinomiale
+  con accesso ad un oracolo per X
+- l'oracolo viene intrrogato una sola volta e l'algoritmo
+  termina fornendo la risposta dell'oracolo
+  
+Riducibilità secondo Turing:
+L'algorimo ha accesso all'Oracolo più volte
+
+
+Se Y è riducibile polinomialmente Y <=P X, da un algoritmo risolto
+da X in tempo polinomiale
+allora esiste Y che risolve il problema decisionale X =(I,q) in tempo polinomiale
+
+se Y <= P X, ma non esiste alcun algoritmo che risolva X in tempo
+polinomiale, allora non è ammesso neanche per Y.
+
+Equivalenza di riducibilità:
+se X <=p Y AND Y <=p X <==> X ==p Y
+
+Problema dell'indipendent Set
+Tipo Grafo : (Non diretto, non pesato, senza loop e archi multipli)
+
+Un indipendent Set in G è SOTTOINSIEME S sottoinsieme i V
+con V vertici non adiacenti
+
+Per ogni i,j i != j (i,j)\€ E
+
+Problema della Copertura:
+Un Set cover di G è un sottoinsieme S'.
+S' è sottoinsieme di V :
+Ogni arco di G ha almeno un estremo in S'.
+Ossia:
+Per ogni (i,j) € E esiste un k € S' | k = i or k = j
+
+Relazione Indipendent Set e Set Cover
+Fatto : sia G=(V,E) è un grafo smmplice . Allora S è un 
+insieme indipendente <==> S' = V \ S è una copertura.
+
+Sia indipendent Set un problema decisionale, le cui istanze
+sono coppie I = (G,k) : G : Grafo semplice, k €|N
+
+sia Q(Indipendent Set) = 1 <==> G contiene una copertura 
+di tagli al più k.
+
+Indipendent set ==P Vertex Cover
+
+NB: La riducibilità polinomiale è transitiva
+X <=P Y AND Y <=P Z ==> < <=P X
+
+Problema del Set Packing
+
+Set Cover : generalizzazione del Vertex Cover
+Set Packing : generalizzazione dell'indipendent set
+		I = (U,S,k) : U insieme finito, S = (S_1,...,S_M}
+					S collezione di sottoinsiemi di U
+					, k intero
+q_SP(I) (Funzione Decisore set Packing
+	qSP(I) = 1 <==> Esistono almeno k sottoinsiemi in S
+	che siano a due a due disgiunti ossia
+	
+	Esiste almeno una qta k di sottoinsiemi S di U tale per cui
+	k è il numero minimo di sottoinsiemi a due a due disgiunti.
+	
+
+Problemi di ottimizzazione combinatorica vincolata (Artificial Intelligence)
+Seggnamento valori discreti in modo da soddisfare i vincoli.
+Def soddisfacibilità su variabili booleane.
+
+Sia X = {x_1,x_2,..,x_n}
+Sia pi_greco -->  pi_greco : X -> {0,1}
+Sia L insieme dei letterali {l_i or not ( l_i )}
+Sia C una clausola C disgiunzione ( l_i_1,...,l_i_k )
+Un assegnamento pi_greco soddisfa una Clausola C solo se
+vi è almeno un letterale l € L della forma l(i) = x(i) AND pi_greco(x(i)) =1
+	oppure l(j) = not(x(j)9 e pi_greco(x(j)) = 0
+
+SAT; Problema di decisiona X = (q,I), Istanze sono {c_i}(x) i> 0
+
+
+Sia P la classe dei problemi di decisione X risolvibili in tempo polinomiale. Ovvero, per ogni
+ problema X ∈ P esiste un algoritmo che lo risolve in tempo polinomiale nella lunghezza delle
+ istanze.
+ Una funzione di decisione, si valuta su una data peculiarità
+sulla istanza 
+
+Certificatore polinomiale per X B  I x {0,1}* .> {0,1}
+
+è UN ALGORITMO
+
+Esiste un polinomio p(.) tale che
+per ogni I € ISTANZA q[i] = 1
+sse esiste una stringa z {0,1}^p([[I])
+TALE PER CUI B(I,z) = qSP
+2 B termina in tempo polinomiale in |i| E |Z|
+
+Z CERTIFICATO DEL FATTO CHE Q)I) ) 1
+
+
+Nel problema Satisfiability, la stringa z denota un asse
+gnamento che soddisfa tutte le clausole. Si noti che 	
+
+USARE IL CERTIFICATORE PER 
+TROVARE UN CERTIFICATO QUALORA
+ESSO ESISTE,
+OSSIA VOLER STABILIRE IL
+VALORE Q(I); DOVREMMO
+ESEGUIRE B(I.z) su tutte
+le stringeh z 2^p(i)
+tal che |z |<= p(i)
+
+

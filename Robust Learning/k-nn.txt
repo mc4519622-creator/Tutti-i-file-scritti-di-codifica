@@ -1,0 +1,16 @@
+min ( y - yCappuccio) 
+ y
+
+min ( f(x) - yCappuccio)
+ x
+min (E(f(x) . yCappuccio))
+ x
+min sign(f(x) - yCappuccio)
+ x
+min d/dx ABS( f(x) - yCappuccio )
+ x
+argmin ||w|| * ||x|| cos Theta
+  Theta
+min sign(cos(Theta))
+  Theta
+arcos (Theta ) = 1/ ||w||* ||x||

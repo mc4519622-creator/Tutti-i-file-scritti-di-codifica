@@ -1,0 +1,36 @@
+La funzione finite deterministic horizon
+assegna la somma dei reward possibili
+nell'arco temporale di learning attraverso
+la loro somma, indicizzando per tempo di
+esecuzione.
+Essendo il numero dei reward auspicabilmente ampio
+tale reward convergerà alla media della popolazione
+dei reward.Vengono considerati i reward iniziali
+e intermedi, oltre che il reward finale.
+
+L'infinite horizon è la stima asintotica della
+media dei reward lungo l'asse temporale, che tende
+all'infinito, valutando sempre il valore atteso
+
+
+
+def mean(val):
+	np.mean(val)
+
+def sumOverI(lista, funct):
+    somma = 0
+	for i in range(len(lista)):
+		somma = somma + funct(lista[i])
+	return somma
+def table (time,state,action):
+	dataFrame = pd.read_csv('stateForAction.csv')
+	return dataFrame
+
+def reward(state,action,t, table):
+	return table[t, state, action]
+def rewardFinal(table):
+	return tail(table)
+__________________________________
+
+def coeff(T):
+	return 1.0/T

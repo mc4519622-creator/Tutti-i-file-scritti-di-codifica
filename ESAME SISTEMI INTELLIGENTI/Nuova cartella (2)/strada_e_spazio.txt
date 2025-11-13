@@ -1,0 +1,8 @@
+def percorri_strada(Veicolo, spazio):
+    if(spazio == 0):
+		return 0
+	else:
+		return percorri_strada(Veicolo,spazio - quantoDiSpazio)
+def quantoDiSpazio():
+	return 1;
+def impegna_incrocioS

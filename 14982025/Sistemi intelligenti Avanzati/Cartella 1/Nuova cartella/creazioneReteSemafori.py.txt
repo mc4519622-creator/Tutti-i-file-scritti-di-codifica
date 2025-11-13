@@ -1,0 +1,23 @@
+def Creazione_rete_di_semafori(listaSemafori):
+    cols = []
+    for elemento in listaSemafori:
+        (x,y, col) = elemento
+        cols.insert(x,col)
+        cols.insert(y,col)
+    return cols   
+len(Creazione_rete_di_semafori([(1,2,color(1)),
+                            (2,3, color(2)),
+                           (3,4, color(0))])
+
+def collegaSemafori(vertexs):
+    idx = 0
+    idx_2 = 1
+    edges = []
+    numb = len(vertexs)-1
+    while(idx < numb):
+        edges.append( ( vertexs[idx], vertexs[idx_2] ) )    
+        idx = idx_2
+        idx_2 = idx_2 + 1
+    return edges
+
+collegaSemafori([1,2,3,4])

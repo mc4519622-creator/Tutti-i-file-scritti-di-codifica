@@ -1,0 +1,34 @@
+SI INIZIA CON GIALLO
+
+		ROSSO = MACCHINA FERMA
+		VERDE = MACCHINA CHE PARTE
+		GIALLO = RALLENTARE ( DECELERAZIONE )
+		
+		SEMAFORI --> INCROCI O LUNGO LE STRADE
+		
+		RAPPORTO AL TRAFFICO()
+		Zona : POCO, MEDIO, TANTA (Tempo)
+		Per ogni zona si ha partizione dei clusters in cui vi è differente traffico di macchine (MAPPA DELLA CITTà) la zona è un insieem di 
+		incroci e strade
+		
+		cittadini =
+			Se un cittadino  (a piedi) impegna l'incrocio  allora deve essere rosso per le macchine, con la stessa durata delle macchine invertita
+		E' connessa la sensoristica dei cittadini e automobilisti
+		
+		Rilevazione Settimanale e poi di alcuni mesi
+			Caso Holiday --> Invernale ed estiva  ---> Traffico medio - vacanzieri 
+			Caso Feriale --> Mediamente quante macchine passano --> traffico medio + lavoratori
+			Limite di velocità
+			
+			
+		Numero Macchine Passano, Limite di Velocità con aumento di 10 km, 
+		
+		Connessione tra semafori : semafori sulla stessa carreggiata, uno per corsia
+			Sapere l'altra via che traffico abbia
+			Media Macchine/ per ogni strada
+			
+			Fase di learning, acquisizione dati
+			
+			Talvolta vi è mancanza di semaforo : rilevato da alto tasso di incidenti
+			
+			

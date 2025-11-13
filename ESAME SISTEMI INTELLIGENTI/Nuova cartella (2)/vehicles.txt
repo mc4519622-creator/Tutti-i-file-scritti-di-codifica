@@ -1,0 +1,54 @@
+def Veicolo(x):
+	return x
+def generaVeicoli():
+	listaVeicoli = []
+	for x in range(100000):
+		listaVeicoli.append(x)
+	return listaVeicoli
+	
+def defineMax_auto_impegna_incrocio():
+    for x in range(3,5):
+		# Tutte le vetture che possono passare 
+		  rispettando il vincolo di velocità e
+		  la distanza di sicurezza
+		# si necessita una stima probabilistica
+		# come la simulazione monte carlo
+
+
+def checkTimerIn(durata,upperbound):
+# si valuta la disuguaglianza, secondo cui dall'
+# inizio dello scatto del semaforo, esso possa avanzare
+nel tempo fino alla durata massima che è l'upperbound
+	return (durata) < upperbound
+
+#tale funzione valuta la fuoriuscita dall'intervallo
+@in cui il semaforo mantiene lo stesso colore
+def checkTimerOut(durata,upperbound):
+	return not ( checkTimerIn (durata,uppeerbound) )
+
+
+def datoVeicolo():
+	return velocita,posizione,inAttesa,ImpegnaIncrocio
+
+def getStatus(veicolo):
+	return datiVeicolo
+
+def acquisizione_dati_realtime()
+	veicoli= np.array(getVeicolo)
+	veicoli['targa'].velocita = getObserveVehicleVel
+	veicoli['targa'].posizione = getObserveVehiclePos
+	veicoli['targa'].inAttesa = getObserveVehicleCoda
+	veicoli['targa'].impegnaIncrocio = getObserveVehicleInIncrocio
+
+def reteStradale(strade, corsie, incroci, semaforo_Intelligente):
+	acquisizione_dati_realtime()
+
+def semaforo_Intelligente(tempo, veicoli):
+    turno = [1,2,3]
+	i = 1
+	timer = range(3,5)
+	tempo_reazione = 1	
+	while(true):]
+        turno[i]
+		i = i + 1 % 3
+		reteStradale[veicoli[random.nextInt(100]]

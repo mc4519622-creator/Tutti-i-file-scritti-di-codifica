@@ -1,0 +1,27 @@
+import random;
+def mazzoCarte(int n, semi=['Cuori','Quadri','Fiori','Picche', specialCards = [1,2,3] ]
+    mazzoC = []
+	for val in range(1, n):
+		for seme in semi:
+			mazzoC.append(val)
+	return mazzoC
+
+def estrazioneCarte(mazzo, n, numCarte):
+    mazzoLocale = []
+	for x in range(0,numCarte):
+		carta = mazzo[random.nextint(n)+1]
+		mazzoLocale.append ( carta )
+		mazzoLocale.remove(carta)
+	return mazzoLocale
+
+def usaSpecialCard(carta, mazzoPossesso, mazzoAvversario):
+    val, seme = carta
+	if val in specialCards:
+	    for k in range(0,val):
+			carta = mazzoAvversario[random.nextInt(val)+1]
+			mazzoPossesso['giocatore'].append(carta)
+			mazzoAvversario.remove(carta)
+	return mazzoPossesso
+	
+def mettiCartaGiu(mazzoCarteInMano, turno):
+	return mazzoCarteInMano[random.nextint(0,3)]

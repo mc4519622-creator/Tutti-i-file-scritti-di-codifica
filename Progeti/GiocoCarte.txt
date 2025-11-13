@@ -1,0 +1,22 @@
+creaMazzo()
+flussoTurni
+    turno == 0
+		pescaCarta
+		giocaCarta ( scegli idx )
+		controlloCartaInTavola (match )
+			se match --> ottieniCarta
+			else
+				continua con prossimo turno
+	turno == 1
+	
+def Gioca
+    listaTurni = flussoTurni()
+	for turno in listaTurni:
+	    carta = pescaCarta(mazzo)
+		mazzoComune.append(giocaCarta)
+    for carta_ in mazzoComune:
+        if matchCarta(carta,carta_):
+		    ottieniCarta(carta,carta_,mazzo[turno])
+			
+			
+		

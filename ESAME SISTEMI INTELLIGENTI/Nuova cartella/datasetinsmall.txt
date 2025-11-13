@@ -1,0 +1,6 @@
+dataset = 'No','aHC','aGL','aTR','aDT','aTD','Answer'
+			1 , 44, 21, 'A', 'Md', 'W',True 
+            2, 16, 26, 'A', 'A', 'W' , False
+            3,  49, 20, 'S', 'A' , 'W', True
+            4, 52, 26, 'A', 'M' , 'W', False
+            5, 29, 30, 'A', 'M', 'W' , False

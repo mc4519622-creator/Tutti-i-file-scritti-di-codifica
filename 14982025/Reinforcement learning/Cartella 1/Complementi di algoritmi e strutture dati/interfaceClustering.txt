@@ -1,0 +1,39 @@
+public interface Clustering{
+	public Boolean minVal(Integer x, Integer y);
+	public Boolean lessThan(Integer x, Integer y)
+	public List<Integer> feature;
+	public List<Integer> centroids;
+	public pointsToCentroids(points,centroid);
+	public assignCentroid(Integer punto, Integer centroids);
+	public computaMedia(Integer baricentro;
+}
+public class CrusteringClass implements Clustering{
+	public Boolean lessThan(x,y)
+		return x < y
+	public Integer minVal(x,y){
+		if ( x > y)
+			return y
+		else
+			return x
+	
+	
+	public List<Integer> feature(dataFrame){
+	    List<Integer> feature_ = new ArrayList<Integer>();
+		leggi csv
+	public  List<Integer> centroids(dataFrame){
+		Random() <- cemtroids
+	public RandomGenerator(x,y){
+		Random generatore = new Random()
+		return generatore.nextInt(x,y)/100:
+	}	
+	public List<Integer> pointGenerator{
+		private List<Integer> points = new ArrayList<Integer>();
+		for(int i = 0; i <35;i++){
+			points.add(RandomGenerator(0,100) / 100;
+		return points;
+		
+	}
+		
+
+]
+

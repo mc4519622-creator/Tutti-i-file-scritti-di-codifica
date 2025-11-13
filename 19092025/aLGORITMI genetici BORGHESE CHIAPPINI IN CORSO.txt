@@ -1,0 +1,19 @@
+Si considera un ampio periodo temporale e molti individui. Si differenzia tra algoritmi genetici classici e la computazione evoluzionistica. Questa ultima va alla ricerca di un problema di ottimo, usando un approccio ispirato alla teoria evoluzionistica. Nasce negli anni '60 con un libro teorico e negli anni '70 si + iniziato a parlare di algoritmi approcciati alla genetica per affrontare una vastità di argomenti.
+Il cromosoma si trova all'interno della cellula, contiene i geni, che a loro volta contengono il DNA il quale è una stringa a doppia elica, composta da 5 basi azotate. Queste coppie formano una specie di piolo e generano il DNA a doppia elica, fino ad assemblare le proteine e gli enzimi. Il cromosoma contiene diversi geni e rappresenta la nostra soluzione.In un arco temporale ampio può esserci da una generazione all'altra la mutazione intergenerazionale e la combinazione
+
+Il flow chart degli algoritmi genetici:
+
+Nel passo iterativo viene applicato il processo di ricombinazione e mutazione al cromosoma.
+La funzione di fitness misura il successo del nuovo individuo nella selezione con l'ambiente.
+La fitness misura il successo di un individuo nuovo nella interazione con l'ambiente. Questa fitness viene utilizzata per selezionare gli elementi delle generazioni successive. E' sensato usare questi algoritmi quando la fitness non è continua e non può essere applicata ottimizzazione.
+
+Generazione random di n cromosomi ==> Valutazione della fitness : Siamo giunti ad un valore ottimo? Ossia quando si giunge in uno scenario in cui la decrescita della funzione obiettivo non sia più significativa.
+Abbiamo come input alla questione ottimale n cromosomi che sono stati generati e sono sopravvisuti lungo le generazioni attraverso il loop di ottimalità, utilizzando le funzioni di ricombinazione e mutazione.
+
+
+
+Come codifichiamo la soluzione : tanti tipi di funzioni : esplicito un elemento è presente o assente, continua, permutazione ( commesso viaggiatore ), codifico mediante alberi di parsing
+
+Codifico 
+
+11:14
